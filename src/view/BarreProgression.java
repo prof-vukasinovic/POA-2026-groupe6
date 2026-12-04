@@ -32,10 +32,14 @@ public class BarreProgression extends JComponent {
     @Override
     protected void paintComponent(Graphics g) {
         Graphics2D g2 = (Graphics2D) g.create();
-        g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+        g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON); // Lissage des formes
         int h = getHeight();
         g2.setColor(Theme.CARTE_CLAIRE);
         g2.fillRoundRect(0, 0, getWidth(), h, h, h);
+
+        /* La barre se remplit progressivement. 
+        * C'est le principe d'un truc qui donne graphiquement l'avancement.
+        */
         int largeur = (int) Math.round(getWidth() * valeur);
         if (largeur > 0) {
             g2.setColor(Theme.VERT);
