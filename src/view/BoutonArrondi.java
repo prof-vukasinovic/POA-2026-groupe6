@@ -52,8 +52,9 @@ public class BoutonArrondi extends JButton {
      */
     @Override
     protected void paintComponent(Graphics g) {
-        // g.create() fait une COPIE de l'outil de dessin : on peut changer ses réglages
-        // (couleur, lissage) sans perturber le dessin des autres composants.
+        /* g.create() fait une COPIE de l'outil de dessin : on peut changer ses réglages
+        * (couleur, lissage) sans perturber le dessin des autres composants.
+        */
         Graphics2D g2 = (Graphics2D) g.create();
 
         // Lissage des bords : sans lui, les coins arrondis auraient des pics pics.
