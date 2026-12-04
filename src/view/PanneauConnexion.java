@@ -33,7 +33,7 @@ public class PanneauConnexion extends JPanel {
         c.fill = GridBagConstraints.HORIZONTAL;
         c.insets = new Insets(5, 0, 5, 0);
 
-        JLabel titre = Theme.etiquette("JavaQuest", Theme.TITRE, Theme.JAUNE);
+        JLabel titre = Theme.etiquette("Myrty", Theme.TITRE, Theme.JAUNE);
         titre.setHorizontalAlignment(JLabel.CENTER);
         carte.add(titre, c);
         JLabel sousTitre = Theme.etiquette("Apprends Java en jouant", Theme.TEXTE_NORMAL, Theme.TEXTE_DISCRET);
