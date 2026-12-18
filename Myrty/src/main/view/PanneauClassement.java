@@ -1,11 +1,11 @@
-package src.view;
+package main.view;
 
 import javax.swing.BorderFactory;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
-import src.controller.ControleurApplication;
-import src.model.Utilisateur;
+import main.controller.ControleurApplication;
+import main.model.Utilisateur;
 
 import java.awt.BorderLayout;
 import java.awt.Color;

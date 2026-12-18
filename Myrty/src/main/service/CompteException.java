@@ -1,4 +1,4 @@
-package src.service;
+package main.service;
 
 /** Problème de compte (pseudo invalide, mot de passe faux...). Le message est affiché à l'utilisateur. */
 public class CompteException extends Exception {

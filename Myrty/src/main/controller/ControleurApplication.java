@@ -1,20 +1,20 @@
-package src.controller;
+package main.controller;
 
-import src.Configuration;
+import main.Configuration;
 
 import java.util.List;
 import java.util.Optional;
 
-import src.model.BilanNiveau;
-import src.model.EtatSession;
-import src.model.Niveau;
-import src.model.Parcours;
-import src.model.ResultatReponse;
-import src.model.SessionNiveau;
-import src.model.Utilisateur;
-import src.service.CompteException;
-import src.service.ServiceClassement;
-import src.service.ServiceCompte;
+import main.model.BilanNiveau;
+import main.model.EtatSession;
+import main.model.Niveau;
+import main.model.Parcours;
+import main.model.ResultatReponse;
+import main.model.SessionNiveau;
+import main.model.Utilisateur;
+import main.service.CompteException;
+import main.service.ServiceClassement;
+import main.service.ServiceCompte;
 
 /**
  * Le "C" de MVC : reçoit les actions de l'utilisateur (clics), met à jour le modèle, puis

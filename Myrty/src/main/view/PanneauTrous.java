@@ -1,8 +1,8 @@
-package src.view;
+package main.view;
 
 import javax.swing.*;
 
-import src.model.NiveauTXT;
+import main.model.NiveauTXT;
 
 import java.awt.Component;
 import java.awt.FlowLayout;

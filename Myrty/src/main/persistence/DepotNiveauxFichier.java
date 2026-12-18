@@ -1,4 +1,4 @@
-package src.persistence;
+package main.persistence;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -11,7 +11,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
-import src.model.Niveau;
+import main.model.Niveau;
 
 /* Lit tous les fichiers "niveau<N>.txt" d'un dossier (niveau1.txt, niveau02.txt, niveau12.txt...).
  * 

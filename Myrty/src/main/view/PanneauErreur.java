@@ -1,4 +1,4 @@
-package src.view;
+package main.view;
 
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -7,7 +7,7 @@ import javax.swing.JComponent;
 import javax.swing.JPanel;
 import javax.swing.JTextArea;
 
-import src.model.NiveauErreur;
+import main.model.NiveauErreur;
 
 import java.awt.Component;
 import java.util.List;

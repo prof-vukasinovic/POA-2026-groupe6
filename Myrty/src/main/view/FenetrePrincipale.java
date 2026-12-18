@@ -1,12 +1,12 @@
-package src.view;
+package main.view;
 
 import javax.swing.JFrame;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 
-import src.controller.ControleurApplication;
-import src.controller.VueApplication;
-import src.model.*;
+import main.controller.ControleurApplication;
+import main.controller.VueApplication;
+import main.model.*;
 
 import java.awt.CardLayout;
 import java.awt.Dimension;

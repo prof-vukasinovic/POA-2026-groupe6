@@ -1,4 +1,4 @@
-package src.service;
+package main.service;
 
 /* Le mot de passe est stocké tel quel (pas de hachage). */
 public class EncodeurEnClair implements EncodeurMotDePasse {

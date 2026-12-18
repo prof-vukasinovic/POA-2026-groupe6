@@ -1,4 +1,4 @@
-package src.view;
+package main.view;
 
 import javax.swing.BorderFactory;
 import javax.swing.JLabel;
@@ -6,7 +6,7 @@ import javax.swing.JPanel;
 import javax.swing.JPasswordField;
 import javax.swing.JTextField;
 
-import src.controller.ControleurApplication;
+import main.controller.ControleurApplication;
 
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;

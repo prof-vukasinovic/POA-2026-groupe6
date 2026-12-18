@@ -1,4 +1,4 @@
-package src.model;
+package main.model;
 
 /** État d'une partie pendant un niveau. */
 public enum EtatSession {

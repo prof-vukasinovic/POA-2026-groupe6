@@ -1,4 +1,4 @@
-package src.persistence;
+package main.persistence;
 
 /* Erreur dans un fichier de niveau (champ manquant, type inconnu...). 
 * Le message est écrit pour l'auteur du niveau. (Correction)

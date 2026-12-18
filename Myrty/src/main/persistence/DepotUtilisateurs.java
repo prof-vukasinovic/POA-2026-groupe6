@@ -1,9 +1,9 @@
-package src.persistence;
+package main.persistence;
 
 import java.util.List;
 import java.util.Optional;
 
-import src.model.Utilisateur;
+import main.model.Utilisateur;
 
 /* Là où sont rangés les comptes. 
  * Le reste du programme ne connaît que cette interface.

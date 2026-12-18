@@ -1,11 +1,11 @@
-package src.view;
+package main.view;
 
 import javax.swing.*;
 
-import src.controller.ControleurApplication;
-import src.model.Niveau;
-import src.model.ResultatReponse;
-import src.model.SessionNiveau;
+import main.controller.ControleurApplication;
+import main.model.Niveau;
+import main.model.ResultatReponse;
+import main.model.SessionNiveau;
 
 import java.awt.*;
 

@@ -1,9 +1,9 @@
-package src.view;
+package main.view;
 
 import java.util.EnumMap;
 import java.util.Map;
 
-import src.model.*;
+import main.model.*;
 
 /* Associe chaque type de niveau au panneau Swing qui sait l'afficher.
  *

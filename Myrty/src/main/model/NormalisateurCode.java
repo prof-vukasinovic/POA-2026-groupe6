@@ -1,4 +1,4 @@
-package src.model;
+package main.model;
 
 /**
  * Prépare un morceau de code pour une comparaison "tolérante" avec la réponse attendue.

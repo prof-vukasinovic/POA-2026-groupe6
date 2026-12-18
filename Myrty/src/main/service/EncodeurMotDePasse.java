@@ -1,4 +1,4 @@
-package src.service;
+package main.service;
 
 /* Transforme un mot de passe avant son stockage et le compare ensuite.
  *

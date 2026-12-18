@@ -1,3 +1,4 @@
+/*
 I. Explication projet
 Je trouve que Myrty c'est un joli nom pour le projet.
 
@@ -15,3 +16,4 @@ Contrôleur  ->  Service  ->  Dépôt (interface)  ->  fichier
 II. Blabla utile
 Il manque : certaines annotations dans view même si j'ai pu en mettre certains à jour.
 Je l'ai testé sur mon PC en mettant des niveaux de merde mais il faut en faire des vrais.
+*/

@@ -1,12 +1,12 @@
-package src.controller;
+package main.controller;
 
 import java.util.List;
 
-import src.model.BilanNiveau;
-import src.model.Parcours;
-import src.model.ResultatReponse;
-import src.model.SessionNiveau;
-import src.model.Utilisateur;
+import main.model.BilanNiveau;
+import main.model.Parcours;
+import main.model.ResultatReponse;
+import main.model.SessionNiveau;
+import main.model.Utilisateur;
 
 /** Ce que le contrôleur demande à la vue.
  */

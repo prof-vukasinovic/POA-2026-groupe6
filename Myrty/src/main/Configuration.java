@@ -1,4 +1,5 @@
-package src;
+package main;
+
 import java.nio.file.Path;
 
 /* Toutes les "règles du jeu" et les chemins de fichiers au même endroit.

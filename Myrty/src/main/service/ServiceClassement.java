@@ -1,7 +1,7 @@
-package src.service;
+package main.service;
 
-import src.model.Utilisateur;
-import src.persistence.DepotUtilisateurs;
+import main.model.Utilisateur;
+import main.persistence.DepotUtilisateurs;
 
 import java.util.Comparator;
 import java.util.List;

@@ -1,4 +1,4 @@
-package src.model;
+package main.model;
 
 /** Ce qui se passe quand l'élève valide une réponse. */
 public enum ResultatReponse {

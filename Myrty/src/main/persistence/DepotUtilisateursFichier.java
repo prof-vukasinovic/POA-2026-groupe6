@@ -1,4 +1,4 @@
-package src.persistence;
+package main.persistence;
 
 import java.io.IOException;
 import java.io.Reader;
@@ -15,7 +15,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Properties;
 
-import src.model.Utilisateur;
+import main.model.Utilisateur;
 
 /* Stocke les comptes dans un fichier texte au format Properties :
  *

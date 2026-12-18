@@ -1,16 +1,17 @@
-package src;
-import src.controller.ControleurApplication;
-import src.model.Niveau;
-import src.model.Parcours;
-import src.persistence.AnalyseurNiveau;
-import src.persistence.DepotNiveauxFichier;
-import src.persistence.DepotUtilisateurs;
-import src.persistence.DepotUtilisateursFichier;
-import src.persistence.FormatNiveauException;
-import src.service.EncodeurEnClair;
-import src.service.ServiceClassement;
-import src.service.ServiceCompte;
-import src.view.FenetrePrincipale;
+package main;
+
+import main.controller.ControleurApplication;
+import main.model.Niveau;
+import main.model.Parcours;
+import main.persistence.AnalyseurNiveau;
+import main.persistence.DepotNiveauxFichier;
+import main.persistence.DepotUtilisateurs;
+import main.persistence.DepotUtilisateursFichier;
+import main.persistence.FormatNiveauException;
+import main.service.EncodeurEnClair;
+import main.service.ServiceClassement;
+import main.service.ServiceCompte;
+import main.view.FenetrePrincipale;
 
 import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;

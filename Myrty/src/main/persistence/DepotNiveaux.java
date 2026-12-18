@@ -1,8 +1,8 @@
-package src.persistence;
+package main.persistence;
 
 import java.util.List;
 
-import src.model.Niveau;
+import main.model.Niveau;
 
 /* Source des niveaux.
  */

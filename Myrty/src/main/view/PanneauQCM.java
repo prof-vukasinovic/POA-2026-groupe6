@@ -1,4 +1,4 @@
-package src.view;
+package main.view;
 
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -6,7 +6,7 @@ import javax.swing.ButtonGroup;
 import javax.swing.JComponent;
 import javax.swing.JPanel;
 
-import src.model.NiveauQCM;
+import main.model.NiveauQCM;
 
 import java.awt.Component;
 import java.awt.Dimension;

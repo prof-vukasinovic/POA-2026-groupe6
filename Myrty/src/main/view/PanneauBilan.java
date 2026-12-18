@@ -1,11 +1,11 @@
-package src.view;
+package main.view;
 
 import javax.swing.BorderFactory;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
-import src.controller.ControleurApplication;
-import src.model.BilanNiveau;
+import main.controller.ControleurApplication;
+import main.model.BilanNiveau;
 
 import java.awt.GridBagLayout;
 import java.awt.GridLayout;

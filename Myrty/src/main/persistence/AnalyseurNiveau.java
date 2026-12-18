@@ -1,4 +1,4 @@
-package src.persistence;
+package main.persistence;
 
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -8,7 +8,7 @@ import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import src.model.*;
+import main.model.*;
 
 /**
  * Transforme le texte d'un fichier de niveau en objet.

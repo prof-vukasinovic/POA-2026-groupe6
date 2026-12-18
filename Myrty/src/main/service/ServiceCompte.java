@@ -1,8 +1,8 @@
-package src.service;
+package main.service;
 
-import src.Configuration;
-import src.model.Utilisateur;
-import src.persistence.DepotUtilisateurs;
+import main.Configuration;
+import main.model.Utilisateur;
+import main.persistence.DepotUtilisateurs;
 
 import java.util.regex.Pattern;
 
