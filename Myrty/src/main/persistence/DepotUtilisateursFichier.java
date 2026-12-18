@@ -99,7 +99,7 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
                 Files.createDirectories(parent);
             }
             try (Writer ecrivain = Files.newBufferedWriter(fichier, StandardCharsets.UTF_8)) {
-                proprietes.store(ecrivain, "Comptes JavaQuest");
+                proprietes.store(ecrivain, "Comptes Myrty");
             }
         } catch (IOException e) {
             throw new UncheckedIOException("Écriture impossible de " + fichier, e);

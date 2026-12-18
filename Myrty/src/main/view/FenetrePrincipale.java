@@ -38,7 +38,7 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     private final PanneauClassement panneauClassement;
 
     public FenetrePrincipale(ControleurApplication controleur) {
-        super("JavaQuest - Apprends Java en jouant");
+        super("Myrty - Apprends Java en jouant");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
         panneauConnexion = new PanneauConnexion(controleur);
@@ -96,6 +96,6 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
 
     @Override
     public void afficherMessage(String message) {
-        JOptionPane.showMessageDialog(this, message, "JavaQuest", JOptionPane.INFORMATION_MESSAGE);
+        JOptionPane.showMessageDialog(this, message, "Myrty", JOptionPane.INFORMATION_MESSAGE);
     }
 }

@@ -1,5 +1,12 @@
-package main;
 
+
+import java.io.UncheckedIOException;
+import java.util.List;
+
+import javax.swing.JOptionPane;
+import javax.swing.SwingUtilities;
+
+import main.Configuration;
 import main.controller.ControleurApplication;
 import main.model.Niveau;
 import main.model.Parcours;
@@ -12,12 +19,6 @@ import main.service.EncodeurEnClair;
 import main.service.ServiceClassement;
 import main.service.ServiceCompte;
 import main.view.FenetrePrincipale;
-
-import javax.swing.JOptionPane;
-import javax.swing.SwingUtilities;
-
-import java.io.UncheckedIOException;
-import java.util.List;
 
 public class Main {
 
@@ -52,7 +53,7 @@ public class Main {
                         + Configuration.DOSSIER_NIVEAUX.toAbsolutePath() + " ».");
             }
         } catch (FormatNiveauException | IllegalArgumentException | UncheckedIOException e) {
-            JOptionPane.showMessageDialog(null, "Impossible de démarrer JavaQuest :\n" + e.getMessage(),
+            JOptionPane.showMessageDialog(null, "Impossible de démarrer Myrty :\n" + e.getMessage(),
                     "Erreur au démarrage", JOptionPane.ERROR_MESSAGE);
             System.exit(1);
         }

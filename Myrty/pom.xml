@@ -2,11 +2,11 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 <modelVersion>4.0.0</modelVersion>
-<groupId>fr.javaquest</groupId>
-<artifactId>javaquest</artifactId>
+<groupId>fr.myrty</groupId>
+<artifactId>myrty</artifactId>
 <version>1.0-SNAPSHOT</version>
 <packaging>jar</packaging>
-<name>JavaQuest</name>
+<name>Myrty</name>
 <description>
 Application Swing pour apprendre les bases de Java en jouant.
 </description>
@@ -39,7 +39,7 @@ Application Swing pour apprendre les bases de Java en jouant.
 <version>3.2.5</version>
 </plugin>
 <!--
- "mvn package" produit un jar exécutable : java -jar target/javaquest-1.0-SNAPSHOT.jar 
+ "mvn package" produit un jar exécutable : java -jar target/myrty-1.0-SNAPSHOT.jar
 -->
 <plugin>
 <groupId>org.apache.maven.plugins</groupId>
@@ -48,7 +48,7 @@ Application Swing pour apprendre les bases de Java en jouant.
 <configuration>
 <archive>
 <manifest>
-<mainClass>main.Main</mainClass>
+<mainClass>Main</mainClass>
 </manifest>
 </archive>
 </configuration>
@@ -61,7 +61,7 @@ Application Swing pour apprendre les bases de Java en jouant.
 <artifactId>exec-maven-plugin</artifactId>
 <version>3.2.0</version>
 <configuration>
-<mainClass>main.Main</mainClass>
+<mainClass>Main</mainClass>
 </configuration>
 </plugin>
 </plugins>
