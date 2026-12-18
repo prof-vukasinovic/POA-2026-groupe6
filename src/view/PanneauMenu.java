@@ -48,7 +48,7 @@ public class PanneauMenu extends JPanel {
 
         JPanel entete = new JPanel(new GridLayout(0, 1, 0, 4));
         entete.setOpaque(false);
-        JLabel titre = Theme.etiquette("JavaQuest", Theme.TITRE, Theme.JAUNE);
+        JLabel titre = Theme.etiquette("Myrty", Theme.TITRE, Theme.JAUNE);
         titre.setHorizontalAlignment(JLabel.CENTER);
         entete.add(titre);
         JLabel avancement = Theme.etiquette("Niveaux terminés : " + parcours.nombreNiveauxTermines(utilisateur)
