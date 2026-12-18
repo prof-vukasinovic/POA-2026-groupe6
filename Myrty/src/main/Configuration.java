@@ -24,8 +24,8 @@ public final class Configuration {
     public static final int TAILLE_CLASSEMENT = 10;
 
     /* Dossier contenant les fichiers niveau1.txt, niveau2.txt, ... */
-    public static final Path DOSSIER_NIVEAUX = Path.of("niveaux");
+    public static final Path DOSSIER_NIVEAUX = Path.of("Myrty", "niveaux");
 
     /* Fichier texte contenant les comptes (pseudo, mot de passe, progression, score). */
-    public static final Path FICHIER_UTILISATEURS = Path.of("donnees", "utilisateurs.properties");
+    public static final Path FICHIER_UTILISATEURS = Path.of("Myrty","donnees", "utilisateurs.properties");
 }

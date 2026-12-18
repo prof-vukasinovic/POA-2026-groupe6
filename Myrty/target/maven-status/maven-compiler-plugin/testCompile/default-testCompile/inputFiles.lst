@@ -1,0 +1,15 @@
+/workspaces/POA-2026-groupe6/Myrty/src/test/controller/ControleurApplicationTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/NiveauErreurTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/NiveauQCMTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/NiveauTXTTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/NiveauxDeTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/NormalisateurCodeTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/ParcoursTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/SessionNiveauTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/model/UtilisateurTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/persistence/AnalyseurNiveauTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/persistence/DepotNiveauxFichierTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/persistence/DepotUtilisateursFichierTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/persistence/DepotUtilisateursMemoire.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/service/ServiceClassementTest.java
+/workspaces/POA-2026-groupe6/Myrty/src/test/service/ServiceCompteTest.java

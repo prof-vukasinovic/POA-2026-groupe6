@@ -1,0 +1,17 @@
+model/NiveauTXTTest.class
+controller/ControleurApplicationTest.class
+service/ServiceCompteTest$1.class
+persistence/DepotUtilisateursFichierTest.class
+model/ParcoursTest.class
+persistence/DepotNiveauxFichierTest.class
+model/NormalisateurCodeTest.class
+controller/ControleurApplicationTest$FausseVue.class
+model/SessionNiveauTest.class
+model/NiveauErreurTest.class
+model/NiveauxDeTest.class
+persistence/AnalyseurNiveauTest.class
+service/ServiceCompteTest.class
+model/NiveauQCMTest.class
+service/ServiceClassementTest.class
+persistence/DepotUtilisateursMemoire.class
+model/UtilisateurTest.class
