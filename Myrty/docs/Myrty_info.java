@@ -24,4 +24,7 @@ Le code est compilable avec Maven mais du coup il y a plein de lignes rouges (No
 Test : 
   cd Myrty
   mvn test
+
+ Nettoyage :
+ mvn clean compile exec:java
 */
