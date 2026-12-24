@@ -5,10 +5,10 @@ LECON: Le compilateur est tres strict. Relis le code ligne par ligne : guillemet
 ---
 CONSIGNE: Ce code ne compile pas. Corrige-le.
 ENONCE:
-String nom = Nour;
+String nom = Bernichi;
 System.out.println(nom);
 CORRECTION:
-String nom = "Nour";
+String nom = "Bernichi";
 System.out.println(nom);
 EXPLICATION: Un texte String doit toujours etre entre guillemets.
 
