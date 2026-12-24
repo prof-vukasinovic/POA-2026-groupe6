@@ -26,7 +26,7 @@ public class Utilisateur {
         this(pseudo, motDePasse, 0, 0);
     }
 
-   /** Compte existant (relu depuis le fichier). */
+    /** Compte existant (relu depuis le fichier). */
     public Utilisateur(String pseudo, String motDePasse, int dernierNiveauTermine, int score) {
         this(pseudo, motDePasse, dernierNiveauTermine, score, "🦊", "bleu");
     }
@@ -42,12 +42,6 @@ public class Utilisateur {
         this.couleur = (couleur == null || couleur.isBlank()) ? "bleu" : couleur;
     }
 
-
-    /**
-     * Enregistre la réussite d'un niveau.
-     * Règle : Les points ne sont accordés qu'à la PREMIÈRE réussite (sinon on pourrait gagner des
-     * points à l'infini en rejouant le niveau 1).
-     */
     public boolean enregistrerReussite(int numeroNiveau, int points) {
         if (numeroNiveau <= dernierNiveauTermine) {
             return false;
@@ -72,7 +66,8 @@ public class Utilisateur {
     public int getScore() {
         return score;
     }
-public String getAvatar() {
+
+    public String getAvatar() {
         return avatar;
     }
 
@@ -90,5 +85,6 @@ public String getAvatar() {
         if (couleur != null && !couleur.isBlank()) {
             this.couleur = couleur;
         }
-   }
+    }
 }
+
