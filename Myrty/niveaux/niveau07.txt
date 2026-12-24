@@ -1,0 +1,30 @@
+TYPE: QCM
+TITRE: Les types de variables
+LECON: En Java, chaque variable a un type. int pour les nombres entiers, double pour les nombres a virgule, String pour le texte et boolean pour vrai ou faux.
+
+---
+QUESTION: Quel type utilise-t-on pour stocker l age 20 ?
+OPTION: String
+OPTION: int
+OPTION: boolean
+OPTION: char
+BONNE: 2
+EXPLICATION: int stocke les nombres entiers comme 20.
+
+---
+QUESTION: Quel type utilise-t-on pour stocker le prix 9.99 ?
+OPTION: int
+OPTION: String
+OPTION: double
+OPTION: boolean
+BONNE: 3
+EXPLICATION: double stocke les nombres a virgule.
+
+---
+QUESTION: Que vaut boolean reussite = true; ?
+OPTION: Le texte true
+OPTION: Vrai
+OPTION: Le nombre 1
+OPTION: Rien
+BONNE: 2
+EXPLICATION: boolean ne peut valoir que true (vrai) ou false (faux).
