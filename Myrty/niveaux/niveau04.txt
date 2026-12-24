@@ -1,0 +1,21 @@
+TYPE: TROUS
+TITRE: Les variables texte
+DESCRIPTION: Complete le code avec le bon mot
+QUESTION 4
+CONSIGNE: Declare une variable texte ville qui vaut "Paris"
+CODE:
+___ ville = "Paris";
+REPONSE: String
+EXPLICATION: String sert a stocker du texte, avec une majuscule.
+QUESTION 5
+CONSIGNE: Affiche le texte Bonjour suivi de la variable prenom
+CODE:
+System.out.println("Bonjour " ___ prenom);
+REPONSE: +
+EXPLICATION: Le + sert a coller du texte et une variable, on appelle ca la concatenation.
+QUESTION 6
+CONSIGNE: Complete pour afficher la longueur du prenom
+CODE:
+System.out.println(prenom.___());
+REPONSE: length
+EXPLICATION: length() donne le nombre de caracteres dans un String.
