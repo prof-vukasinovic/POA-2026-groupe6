@@ -44,7 +44,7 @@ public class PanneauClassement extends JPanel {
         for (int i = 0; i < classement.size(); i++) {
             Utilisateur u = classement.get(i);
             boolean moi = courant != null && u.getPseudo().equalsIgnoreCase(courant.getPseudo());
-            ajouterLigne(tableau, i + 1, String.valueOf(i + 1), u.getPseudo(),
+            ajouterLigne(tableau, i + 1, String.valueOf(i + 1), u.getAvatar() + " " + u.getPseudo(),
                     String.valueOf(u.getDernierNiveauTermine()), u.getScore() + " pts",
                     moi ? Theme.JAUNE : Theme.TEXTE, moi ? Theme.ENONCE : Theme.TEXTE_NORMAL);
         }
