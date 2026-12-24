@@ -74,13 +74,16 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
             if (!nomPropriete.endsWith(SUFFIXE_PSEUDO)) {
                 continue;
             }
-           Utilisateur utilisateur = new Utilisateur(
+           String prefixe = nomPropriete.substring(0, nomPropriete.length() - SUFFIXE_PSEUDO.length());
+            Utilisateur utilisateur = new Utilisateur(
                     proprietes.getProperty(nomPropriete),
                     proprietes.getProperty(prefixe + ".motDePasse", ""),
                     entier(proprietes.getProperty(prefixe + ".dernierNiveau")),
                     entier(proprietes.getProperty(prefixe + ".score")),
                     proprietes.getProperty(prefixe + ".avatar", "🦊"),
                     proprietes.getProperty(prefixe + ".couleur", "bleu"));
+            parCle.put(cle(utilisateur.getPseudo()), utilisateur);
+        }
         }
     }
 
