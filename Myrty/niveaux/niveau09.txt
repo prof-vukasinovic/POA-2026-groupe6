@@ -1,0 +1,37 @@
+TYPE: ERREUR
+TITRE: Trouver l'erreur 2
+LECON: Le compilateur est tres strict. Relis le code ligne par ligne : guillemets, point-virgule, majuscules et symboles.
+
+---
+CONSIGNE: Ce code ne compile pas. Corrige-le.
+ENONCE:
+String nom = Nour;
+System.out.println(nom);
+CORRECTION:
+String nom = "Nour";
+System.out.println(nom);
+EXPLICATION: Un texte String doit toujours etre entre guillemets.
+
+---
+CONSIGNE: Une faute s'est glissee dans ce code. Corrige-la.
+ENONCE:
+int age = 20;
+if (age = 20) {
+    System.out.println("Vingt ans");
+}
+CORRECTION:
+int age = 20;
+if (age == 20) {
+    System.out.println("Vingt ans");
+}
+EXPLICATION: Dans un if, pour comparer on utilise == et pas =.
+
+---
+CONSIGNE: Ce code ne compile pas. Corrige-le.
+ENONCE:
+int prix = 9.99;
+System.out.println(prix);
+CORRECTION:
+double prix = 9.99;
+System.out.println(prix);
+EXPLICATION: int est pour les nombres entiers. Pour 9.99 il faut double.
