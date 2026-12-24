@@ -50,6 +50,12 @@ public class PanneauMenu extends JPanel {
         entete.setOpaque(false);
         JLabel avatar = Theme.etiquette(utilisateur.getAvatar(), Theme.TITRE, Theme.TEXTE);
         avatar.setHorizontalAlignment(JLabel.CENTER);
+        if (utilisateur.getCouleur().equals("rouge")) avatar.setForeground(java.awt.Color.RED);
+        if (utilisateur.getCouleur().equals("vert")) avatar.setForeground(java.awt.Color.GREEN);
+        if (utilisateur.getCouleur().equals("violet")) avatar.setForeground(java.awt.Color.MAGENTA);
+        if (utilisateur.getCouleur().equals("orange")) avatar.setForeground(java.awt.Color.ORANGE);
+        if (utilisateur.getCouleur().equals("jaune")) avatar.setForeground(java.awt.Color.YELLOW);
+        if (utilisateur.getCouleur().equals("bleu")) avatar.setForeground(java.awt.Color.CYAN);
         entete.add(avatar);
         JLabel titre = Theme.etiquette("Myrty", Theme.TITRE, Theme.JAUNE);
         titre.setHorizontalAlignment(JLabel.CENTER);
