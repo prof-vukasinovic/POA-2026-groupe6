@@ -18,18 +18,29 @@ public class Utilisateur {
     private final String motDePasse;
     private int dernierNiveauTermine;
     private int score;
+    private String avatar;
+    private String couleur;
 
     /** Nouveau compte : aucune progression, aucun point. */
     public Utilisateur(String pseudo, String motDePasse) {
         this(pseudo, motDePasse, 0, 0);
     }
 
-    /** Compte existant (relu depuis le fichier). */
+   /** Compte existant (relu depuis le fichier). */
     public Utilisateur(String pseudo, String motDePasse, int dernierNiveauTermine, int score) {
+        this(pseudo, motDePasse, dernierNiveauTermine, score, "🦊", "bleu");
+    }
+
+    /** Compte avec personnalisation. */
+    public Utilisateur(String pseudo, String motDePasse, int dernierNiveauTermine, int score,
+                       String avatar, String couleur) {
         this.pseudo = Objects.requireNonNull(pseudo);
         this.motDePasse = Objects.requireNonNull(motDePasse);
         this.dernierNiveauTermine = Math.max(0, dernierNiveauTermine);
         this.score = Math.max(0, score);
+        this.avatar = (avatar == null || avatar.isBlank()) ? "🦊" : avatar;
+        this.couleur = (couleur == null || couleur.isBlank()) ? "bleu" : couleur;
+    }
     }
 
     /**
@@ -61,4 +72,22 @@ public class Utilisateur {
     public int getScore() {
         return score;
     }
+public String getAvatar() {
+        return avatar;
+    }
+
+    public void setAvatar(String avatar) {
+        if (avatar != null && !avatar.isBlank()) {
+            this.avatar = avatar;
+        }
+    }
+
+    public String getCouleur() {
+        return couleur;
+    }
+
+    public void setCouleur(String couleur) {
+        if (couleur != null && !couleur.isBlank()) {
+            this.couleur = couleur;
+        }
 }
