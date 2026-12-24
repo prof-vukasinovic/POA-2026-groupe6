@@ -60,7 +60,7 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
         return pseudo.strip().toLowerCase(Locale.ROOT);
     }
 
-    private void charger() {
+     private void charger() {
         if (!Files.exists(fichier)) {
             return;
         }
@@ -74,7 +74,7 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
             if (!nomPropriete.endsWith(SUFFIXE_PSEUDO)) {
                 continue;
             }
-           String prefixe = nomPropriete.substring(0, nomPropriete.length() - SUFFIXE_PSEUDO.length());
+            String prefixe = nomPropriete.substring(0, nomPropriete.length() - SUFFIXE_PSEUDO.length());
             Utilisateur utilisateur = new Utilisateur(
                     proprietes.getProperty(nomPropriete),
                     proprietes.getProperty(prefixe + ".motDePasse", ""),
@@ -83,7 +83,6 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
                     proprietes.getProperty(prefixe + ".avatar", "🦊"),
                     proprietes.getProperty(prefixe + ".couleur", "bleu"));
             parCle.put(cle(utilisateur.getPseudo()), utilisateur);
-        }
         }
     }
 
