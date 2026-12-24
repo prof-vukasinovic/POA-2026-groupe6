@@ -119,6 +119,19 @@ public class ControleurApplication {
         serviceCompte.sauvegarder(utilisateur);
         afficherMenu();
     }
+    public void changerCouleur() {
+        String[] couleurs = {"bleu", "rouge", "vert", "violet", "orange", "jaune"};
+        int index = 0;
+        for (int i = 0; i < couleurs.length; i++) {
+            if (couleurs[i].equals(utilisateur.getCouleur())) {
+                index = i;
+                break;
+            }
+        }
+        utilisateur.setCouleur(couleurs[(index + 1) % couleurs.length]);
+        serviceCompte.sauvegarder(utilisateur);
+        afficherMenu();
+    }
 
     // Jeu
 
