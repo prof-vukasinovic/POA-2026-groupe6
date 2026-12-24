@@ -1,0 +1,30 @@
+TYPE: QCM
+TITRE: Les conditions if else
+LECON: if teste une condition. Si elle est vraie, le code dans les accolades s execute. Sinon, c est le else qui s execute.
+
+---
+QUESTION: Que va afficher ce code ? int note = 15; if (note >= 10) { System.out.println("Reussi"); } else { System.out.println("Rate"); }
+OPTION: Rate
+OPTION: Reussi
+OPTION: 15
+OPTION: Rien
+BONNE: 2
+EXPLICATION: 15 est plus grand que 10, donc la condition est vraie.
+
+---
+QUESTION: Quel symbole veut dire egal en Java dans un if ?
+OPTION: =
+OPTION: ==
+OPTION: !=
+OPTION: =>
+BONNE: 2
+EXPLICATION: == compare, alors que = donne une valeur a une variable.
+
+---
+QUESTION: Que veut dire else ?
+OPTION: Sinon
+OPTION: Et
+OPTION: Alors
+OPTION: Fin
+BONNE: 1
+EXPLICATION: else veut dire sinon, il s execute quand le if est faux.
