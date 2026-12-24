@@ -105,6 +105,20 @@ public class ControleurApplication {
     public void afficherClassement() {
         vue.afficherClassement(serviceClassement.meilleurs(Configuration.TAILLE_CLASSEMENT), utilisateur);
     }
+    /** Change l'avatar pour le suivant dans la liste, puis sauvegarde. */
+    public void changerAvatar() {
+        String[] avatars = {"🦊", "🐼", "🦉", "🐸", "🦁", "🐙", "🤖", "👾"};
+        int index = 0;
+        for (int i = 0; i < avatars.length; i++) {
+            if (avatars[i].equals(utilisateur.getAvatar())) {
+                index = i;
+                break;
+            }
+        }
+        utilisateur.setAvatar(avatars[(index + 1) % avatars.length]);
+        serviceCompte.sauvegarder(utilisateur);
+        afficherMenu();
+    }
 
     // Jeu
 
