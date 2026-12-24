@@ -48,6 +48,9 @@ public class PanneauMenu extends JPanel {
 
         JPanel entete = new JPanel(new GridLayout(0, 1, 0, 4));
         entete.setOpaque(false);
+        JLabel avatar = Theme.etiquette(utilisateur.getAvatar(), Theme.TITRE, Theme.TEXTE);
+        avatar.setHorizontalAlignment(JLabel.CENTER);
+        entete.add(avatar);
         JLabel titre = Theme.etiquette("Myrty", Theme.TITRE, Theme.JAUNE);
         titre.setHorizontalAlignment(JLabel.CENTER);
         entete.add(titre);
@@ -78,6 +81,9 @@ public class PanneauMenu extends JPanel {
         BoutonArrondi classement = new BoutonArrondi("Classement", Theme.CARTE_CLAIRE);
         classement.addActionListener(e -> controleur.afficherClassement());
         boutons.add(classement);
+        BoutonArrondi changerAvatar = new BoutonArrondi("Changer d'avatar", Theme.CARTE_CLAIRE);
+        changerAvatar.addActionListener(e -> controleur.changerAvatar());
+        boutons.add(changerAvatar);
 
         BoutonArrondi deconnexion = new BoutonArrondi("Se déconnecter", Theme.CARTE_CLAIRE);
         deconnexion.addActionListener(e -> controleur.deconnecter());
