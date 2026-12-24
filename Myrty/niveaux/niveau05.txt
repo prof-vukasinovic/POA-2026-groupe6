@@ -1,20 +1,18 @@
 TYPE: TROUS
 TITRE: Les conditions
-DESCRIPTION: Complete le code avec le bon mot
+LECON: Complete le code avec le bon mot.
 
-QUESTION 1
+---
 CONSIGNE: Complete la condition si age est superieur ou egal a 18
-CODE:
-if (age ___ 18) {
+ENONCE: if (age ___ 18) {
     System.out.println("Majeur");
 }
 REPONSE: >=
 EXPLICATION: >= veut dire superieur ou egal.
 
-QUESTION 2
+---
 CONSIGNE: Complete pour le cas contraire
-CODE:
-if (age >= 18) {
+ENONCE: if (age >= 18) {
     System.out.println("Majeur");
 } ___ {
     System.out.println("Mineur");
@@ -22,10 +20,9 @@ if (age >= 18) {
 REPONSE: else
 EXPLICATION: else s execute quand la condition du if est fausse.
 
-QUESTION 3
+---
 CONSIGNE: Complete pour tester si note est egale a 20
-CODE:
-if (note ___ 20) {
+ENONCE: if (note ___ 20) {
     System.out.println("Parfait");
 }
 REPONSE: ==
