@@ -74,13 +74,13 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
             if (!nomPropriete.endsWith(SUFFIXE_PSEUDO)) {
                 continue;
             }
-            String prefixe = nomPropriete.substring(0, nomPropriete.length() - SUFFIXE_PSEUDO.length());
-            Utilisateur utilisateur = new Utilisateur(
+           Utilisateur utilisateur = new Utilisateur(
                     proprietes.getProperty(nomPropriete),
                     proprietes.getProperty(prefixe + ".motDePasse", ""),
                     entier(proprietes.getProperty(prefixe + ".dernierNiveau")),
-                    entier(proprietes.getProperty(prefixe + ".score")));
-            parCle.put(cle(utilisateur.getPseudo()), utilisateur);
+                    entier(proprietes.getProperty(prefixe + ".score")),
+                    proprietes.getProperty(prefixe + ".avatar", "🦊"),
+                    proprietes.getProperty(prefixe + ".couleur", "bleu"));
         }
     }
 
@@ -92,6 +92,8 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
             proprietes.setProperty(prefixe + ".motDePasse", u.getMotDePasse());
             proprietes.setProperty(prefixe + ".dernierNiveau", String.valueOf(u.getDernierNiveauTermine()));
             proprietes.setProperty(prefixe + ".score", String.valueOf(u.getScore()));
+            proprietes.setProperty(prefixe + ".avatar", u.getAvatar());
+            proprietes.setProperty(prefixe + ".couleur", u.getCouleur());
         }
         try {
             Path parent = fichier.toAbsolutePath().getParent();
