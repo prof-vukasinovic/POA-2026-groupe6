@@ -84,6 +84,9 @@ public class PanneauMenu extends JPanel {
         BoutonArrondi changerAvatar = new BoutonArrondi("Changer d'avatar", Theme.CARTE_CLAIRE);
         changerAvatar.addActionListener(e -> controleur.changerAvatar());
         boutons.add(changerAvatar);
+        BoutonArrondi changerCouleur = new BoutonArrondi("Couleur : " + utilisateur.getCouleur(), Theme.CARTE_CLAIRE);
+        changerCouleur.addActionListener(e -> controleur.changerCouleur());
+        boutons.add(changerCouleur);
 
         BoutonArrondi deconnexion = new BoutonArrondi("Se déconnecter", Theme.CARTE_CLAIRE);
         deconnexion.addActionListener(e -> controleur.deconnecter());
