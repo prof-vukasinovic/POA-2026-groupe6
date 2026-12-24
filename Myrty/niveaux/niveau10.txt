@@ -1,0 +1,35 @@
+TYPE: ERREUR
+TITRE: Trouver l'erreur 3
+LECON: Attention aux boucles : le compteur, la condition et l incrementation doivent etre corrects, sinon la boucle ne s arrete jamais.
+
+---
+CONSIGNE: Cette boucle ne s arrete jamais. Corrige-la.
+ENONCE:
+for (int i = 0; i < 5; i--) {
+    System.out.println(i);
+}
+CORRECTION:
+for (int i = 0; i < 5; i++) {
+    System.out.println(i);
+}
+EXPLICATION: i-- fait diminuer i, donc i reste toujours plus petit que 5. Il faut i++.
+
+---
+CONSIGNE: Ce code ne compile pas. Corrige-le.
+ENONCE:
+boolean reussite = vrai;
+System.out.println(reussite);
+CORRECTION:
+boolean reussite = true;
+System.out.println(reussite);
+EXPLICATION: En Java, vrai s ecrit true en anglais.
+
+---
+CONSIGNE: Une faute s'est glissee dans ce code. Corrige-la.
+ENONCE:
+string ville = "Paris";
+System.out.println(ville);
+CORRECTION:
+String ville = "Paris";
+System.out.println(ville);
+EXPLICATION: String prend toujours une majuscule en Java.
