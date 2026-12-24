@@ -1,0 +1,33 @@
+TYPE: TROUS
+TITRE: Les boucles
+DESCRIPTION: Complete le code avec le bon mot
+
+QUESTION 1
+CONSIGNE: Complete la boucle qui compte de 0 a 4
+CODE:
+for (int i = 0; i < 5; ___) {
+    System.out.println(i);
+}
+REPONSE: i++
+EXPLICATION: i++ augmente i de 1 a chaque tour.
+
+QUESTION 2
+CONSIGNE: Complete la boucle qui se repete tant que compteur est plus petit que 3
+CODE:
+int compteur = 0;
+___ (compteur < 3) {
+    compteur++;
+}
+REPONSE: while
+EXPLICATION: while repete tant que la condition est vraie.
+
+QUESTION 3
+CONSIGNE: Complete pour arreter la boucle tout de suite
+CODE:
+for (int i = 0; i < 10; i++) {
+    if (i == 5) {
+        ___;
+    }
+}
+REPONSE: break
+EXPLICATION: break sort immediatement de la boucle.
