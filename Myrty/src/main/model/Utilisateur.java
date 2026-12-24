@@ -41,7 +41,7 @@ public class Utilisateur {
         this.avatar = (avatar == null || avatar.isBlank()) ? "🦊" : avatar;
         this.couleur = (couleur == null || couleur.isBlank()) ? "bleu" : couleur;
     }
-    }
+
 
     /**
      * Enregistre la réussite d'un niveau.
@@ -90,4 +90,5 @@ public String getAvatar() {
         if (couleur != null && !couleur.isBlank()) {
             this.couleur = couleur;
         }
+   }
 }
