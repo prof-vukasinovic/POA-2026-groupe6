@@ -17,6 +17,7 @@ import main.persistence.DepotUtilisateursFichier;
 import main.persistence.FormatNiveauException;
 import main.service.EncodeurEnClair;
 import main.service.ServiceClassement;
+import main.service.ServiceCompilateur;
 import main.service.ServiceCompte;
 import main.view.FenetrePrincipale;
 
@@ -40,7 +41,9 @@ public class Main {
             // Services et contrôleur
             ServiceCompte serviceCompte = new ServiceCompte(depot, new EncodeurEnClair());
             ServiceClassement serviceClassement = new ServiceClassement(depot);
-            ControleurApplication controleur = new ControleurApplication(serviceCompte, serviceClassement, parcours);
+            ServiceCompilateur serviceCompilateur = new ServiceCompilateur(Configuration.DELAI_MAX_EXECUTION_SECONDES);
+            ControleurApplication controleur = new ControleurApplication(serviceCompte, serviceClassement,
+                    serviceCompilateur, parcours);
 
             // Vue, puis on relie le contrôleur à la vue et on démarre
             FenetrePrincipale fenetre = new FenetrePrincipale(controleur);

@@ -30,6 +30,9 @@ public interface VueApplication {
 
     void afficherClassement(List<Utilisateur> classement, Utilisateur utilisateurCourant);
 
+    /** Mini éditeur où l'élève écrit et exécute du code. */
+    void afficherCompilateur();
+
     /** Information ponctuelle (ex : "Mince alors, j'ai eu la flemme de faire pls de niveaux"). */
     void afficherMessage(String message);
 }

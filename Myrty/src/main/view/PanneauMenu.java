@@ -87,6 +87,11 @@ public class PanneauMenu extends JPanel {
         BoutonArrondi classement = new BoutonArrondi("Classement", Theme.CARTE_CLAIRE);
         classement.addActionListener(e -> controleur.afficherClassement());
         boutons.add(classement);
+
+        BoutonArrondi compilateur = new BoutonArrondi("Compilateur", Theme.CARTE_CLAIRE);
+        compilateur.addActionListener(e -> controleur.afficherCompilateur());
+        boutons.add(compilateur);
+
         BoutonArrondi changerAvatar = new BoutonArrondi("Changer d'avatar", Theme.CARTE_CLAIRE);
         changerAvatar.addActionListener(e -> controleur.changerAvatar());
         boutons.add(changerAvatar);
