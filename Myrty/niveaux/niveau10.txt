@@ -33,3 +33,30 @@ CORRECTION:
 String ville = "Paris";
 System.out.println(ville);
 EXPLICATION: String prend toujours une majuscule en Java.
+
+---
+CONSIGNE: Plus difficile : ce code doit afficher 0, 1 et 2, mais il ne s'arrête jamais. Ajoute la ligne qui manque à la fin de la boucle.
+ENONCE:
+int i = 0;
+while (i < 3) {
+    System.out.println(i);
+}
+CORRECTION:
+int i = 0;
+while (i < 3) {
+    System.out.println(i);
+    i++;
+}
+CORRECTION:
+int i = 0;
+while (i < 3) {
+    System.out.println(i);
+    i = i + 1;
+}
+CORRECTION:
+int i = 0;
+while (i < 3) {
+    System.out.println(i);
+    i += 1;
+}
+EXPLICATION: Dans un `while`, c'est à nous de faire avancer le compteur, sinon la condition reste toujours vraie.

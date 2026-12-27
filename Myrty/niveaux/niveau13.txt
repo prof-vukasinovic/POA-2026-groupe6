@@ -1,0 +1,49 @@
+TYPE: ERREUR
+TITRE: Trouver l'erreur : les tableaux
+LECON: Un tableau range plusieurs valeurs du même type. Les cases sont numérotées à partir de 0 : dans un tableau de 3 cases, la dernière porte donc le numéro 2.
+
+---
+CONSIGNE: On veut afficher la dernière note. Corrige le code.
+ENONCE:
+int[] notes = {12, 15, 9};
+System.out.println(notes[3]);
+CORRECTION:
+int[] notes = {12, 15, 9};
+System.out.println(notes[2]);
+CORRECTION:
+int[] notes = {12, 15, 9};
+System.out.println(notes[notes.length - 1]);
+EXPLICATION: On compte à partir de 0 : la troisième case porte le numéro 2.
+
+---
+CONSIGNE: Ce tableau doit contenir des prénoms. Corrige le code.
+ENONCE:
+int[] prenoms = {"Nour", "Sam"};
+CORRECTION:
+String[] prenoms = {"Nour", "Sam"};
+EXPLICATION: Le type écrit devant les crochets est celui des valeurs : ici du texte, donc `String`.
+
+---
+CONSIGNE: Plus difficile : ce code doit additionner toutes les notes, mais il plante. Corrige la boucle.
+ENONCE:
+int[] notes = {12, 15, 9};
+int somme = 0;
+for (int i = 0; i <= notes.length; i++) {
+    somme += notes[i];
+}
+System.out.println(somme);
+CORRECTION:
+int[] notes = {12, 15, 9};
+int somme = 0;
+for (int i = 0; i < notes.length; i++) {
+    somme += notes[i];
+}
+System.out.println(somme);
+CORRECTION:
+int[] notes = {12, 15, 9};
+int somme = 0;
+for (int i = 0; i <= notes.length - 1; i++) {
+    somme += notes[i];
+}
+System.out.println(somme);
+EXPLICATION: `notes.length` vaut 3, mais la dernière case porte le numéro 2 : il faut `<` et pas `<=`.

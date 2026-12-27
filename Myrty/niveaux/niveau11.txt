@@ -1,0 +1,23 @@
+# NIVEAU 11 - niveau de type CODE : l'élève écrit un programme et l'exécute
+# DEPART (facultatif) est le code affiché au début. SORTIE est ce que le programme doit afficher.
+TYPE: CODE
+TITRE: Mes premiers programmes
+LECON: Un programme Java commence toujours par la méthode `main`. Écris tes instructions entre ses accolades.
+Pour afficher quelque chose, utilise `System.out.println(...)`.
+
+---
+CONSIGNE: Affiche le texte Bonjour Java
+SORTIE: Bonjour Java
+EXPLICATION: Le texte à afficher s'écrit entre guillemets.
+
+---
+CONSIGNE: Crée une variable `age` qui vaut 20, puis affiche-la.
+SORTIE: 20
+EXPLICATION: `int age = 20;` crée la variable. On l'affiche sans guillemets, sinon Java écrirait le mot age.
+
+---
+CONSIGNE: Plus difficile : crée deux variables entières qui valent 17 et 5. Affiche le résultat de leur division entière, puis le reste, un par ligne.
+SORTIE:
+3
+2
+EXPLICATION: Entre deux entiers, `/` donne la division sans virgule et `%` donne le reste.

@@ -15,7 +15,7 @@ import java.util.List;
  *   - QCM : 1 élément = le texte de l'option choisie
  *   - TXT : 1 élément par trou, dans l'ordre
  *   - Erreur : 1 élément = le code complet corrigé
- * Un futur niveau "compilable" aurait lui aussi 1 élément : le code de l'élève. (Si on arrive à le faire, sinon ligne à supprimer)
+ *   - Code : 1 élément = ce que le programme de l'élève a affiché
  */
 public abstract class Niveau {
 

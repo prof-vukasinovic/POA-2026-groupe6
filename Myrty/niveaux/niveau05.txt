@@ -27,3 +27,13 @@ ENONCE: if (note ___ 20) {
 }
 REPONSE: ==
 EXPLICATION: == sert a comparer, = sert a donner une valeur.
+
+---
+CONSIGNE: Plus difficile : complète pour tester si age est compris entre 12 et 17 (inclus).
+ENONCE:
+if (age >= 12 ___ age ___ 17) {
+    System.out.println("Adolescent");
+}
+REPONSE: &&
+REPONSE: <=
+EXPLICATION: `&&` veut dire "et" : les deux conditions doivent être vraies en même temps.

@@ -28,3 +28,12 @@ OPTION: Alors
 OPTION: Fin
 BONNE: 1
 EXPLICATION: else veut dire sinon, il s execute quand le if est faux.
+
+---
+QUESTION: Plus difficile : que va afficher ce code ? int x = 5; if (x > 3) { System.out.println("A"); } else if (x > 4) { System.out.println("B"); } else { System.out.println("C"); }
+OPTION: A
+OPTION: B
+OPTION: A puis B
+OPTION: C
+BONNE: 1
+EXPLICATION: Java s'arrête à la première condition vraie : `x > 3` est vraie, donc les suivantes ne sont même pas testées.

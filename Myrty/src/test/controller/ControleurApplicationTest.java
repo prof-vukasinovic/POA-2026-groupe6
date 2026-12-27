@@ -12,6 +12,7 @@ import main.model.Utilisateur;
 import persistence.DepotUtilisateursMemoire;
 import main.service.EncodeurEnClair;
 import main.service.ServiceClassement;
+import main.service.ServiceCompilateur;
 import main.service.ServiceCompte;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -33,6 +34,8 @@ class ControleurApplicationTest {
         BilanNiveau bilan;
         String message;
         List<Utilisateur> classement;
+        boolean compilateurAffiche;
+        boolean choixNiveauAffiche;
 
         @Override
         public void afficherConnexion(String message) {
@@ -67,6 +70,16 @@ class ControleurApplicationTest {
         }
 
         @Override
+        public void afficherChoixNiveau(Utilisateur utilisateur, Parcours parcours) {
+            choixNiveauAffiche = true;
+        }
+
+        @Override
+        public void afficherCompilateur() {
+            compilateurAffiche = true;
+        }
+
+        @Override
         public void afficherMessage(String message) {
             this.message = message;
         }
@@ -84,7 +97,7 @@ class ControleurApplicationTest {
         Parcours parcours = new Parcours(List.of(
                 NiveauxDeTest.qcm(1, 2), NiveauxDeTest.qcm(2, 1), NiveauxDeTest.qcm(3, 1)));
         controleur = new ControleurApplication(new ServiceCompte(depot, new EncodeurEnClair()),
-                new ServiceClassement(depot), parcours);
+                new ServiceClassement(depot), new ServiceCompilateur(5), parcours);
         controleur.setVue(vue);
         controleur.creerCompte("alice", "secret");
     }
@@ -112,6 +125,24 @@ class ControleurApplicationTest {
         controleur.demarrer();
         assertTrue(vue.connexionAffichee);
         assertNull(vue.messageConnexion);
+    }
+
+    @Test
+    void leJoueurPeutOuvrirLaListeDesNiveaux() {
+        controleur.afficherChoixNiveau();
+        assertTrue(vue.choixNiveauAffiche);
+    }
+
+    @Test
+    void leBoutonCompilateurOuvreLeCompilateur() {
+        controleur.afficherCompilateur();
+        assertTrue(vue.compilateurAffiche);
+    }
+
+    @Test
+    void leCodeDeLEleveEstExecute() throws Exception {
+        String code = "public class Main { public static void main(String[] a) { System.out.print(1 + 2); } }";
+        assertEquals("3", controleur.executerCode(code).sortie());
     }
 
     @Test
@@ -204,10 +235,10 @@ class ControleurApplicationTest {
     }
 
     @Test
-    void revenirAuDebutRelanceLeNiveauUnSansEffacerLaProgression() {
+    void rejouerLeNiveauUnNEffacePasLaProgression() {
         controleur.reprendre();
         reussirLeNiveauEnCours();
-        controleur.recommencerAuDebut();
+        controleur.lancerNiveau(NiveauxDeTest.qcm(1, 2));
         assertEquals(1, vue.session.getNiveau().getNumero());
         assertEquals(1, depot.trouver("alice").orElseThrow().getDernierNiveauTermine());
     }

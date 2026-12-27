@@ -27,6 +27,8 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     private static final String NIVEAU = "NIVEAU";
     private static final String BILAN = "BILAN";
     private static final String CLASSEMENT = "CLASSEMENT";
+    private static final String COMPILATEUR = "COMPILATEUR";
+    private static final String CHOIX_NIVEAU = "CHOIX_NIVEAU";
 
     private final CardLayout cartes = new CardLayout();
     private final JPanel conteneur = new JPanel(cartes);
@@ -36,6 +38,8 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     private final PanneauNiveau panneauNiveau;
     private final PanneauBilan panneauBilan;
     private final PanneauClassement panneauClassement;
+    private final PanneauCompilateur panneauCompilateur;
+    private final PanneauChoixNiveau panneauChoixNiveau;
 
     public FenetrePrincipale(ControleurApplication controleur) {
         super("Myrty - Apprends Java en jouant");
@@ -46,12 +50,20 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
         panneauNiveau = new PanneauNiveau(controleur);
         panneauBilan = new PanneauBilan(controleur);
         panneauClassement = new PanneauClassement(controleur);
+        panneauCompilateur = new PanneauCompilateur(controleur);
+        panneauChoixNiveau = new PanneauChoixNiveau(controleur);
+
+        // Les niveaux CODE ont besoin du contrôleur pour exécuter le programme de l'élève.
+        FabriquePanneauxQuestion.enregistrer(TypeNiveau.CODE,
+                (niveau, i) -> new PanneauCode(((NiveauCode) niveau).getQuestion(i), controleur));
 
         conteneur.add(panneauConnexion, CONNEXION);
         conteneur.add(panneauMenu, MENU);
         conteneur.add(panneauNiveau, NIVEAU);
         conteneur.add(panneauBilan, BILAN);
         conteneur.add(panneauClassement, CLASSEMENT);
+        conteneur.add(panneauCompilateur, COMPILATEUR);
+        conteneur.add(panneauChoixNiveau, CHOIX_NIVEAU);
         setContentPane(conteneur);
 
         setMinimumSize(new Dimension(920, 700));
@@ -69,6 +81,12 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     public void afficherMenu(Utilisateur utilisateur, Parcours parcours) {
         panneauMenu.afficher(utilisateur, parcours);
         cartes.show(conteneur, MENU);
+    }
+
+    @Override
+    public void afficherChoixNiveau(Utilisateur utilisateur, Parcours parcours) {
+        panneauChoixNiveau.afficher(utilisateur, parcours);
+        cartes.show(conteneur, CHOIX_NIVEAU);
     }
 
     @Override
@@ -92,6 +110,11 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     public void afficherClassement(List<Utilisateur> classement, Utilisateur utilisateurCourant) {
         panneauClassement.afficher(classement, utilisateurCourant);
         cartes.show(conteneur, CLASSEMENT);
+    }
+
+    @Override
+    public void afficherCompilateur() {
+        cartes.show(conteneur, COMPILATEUR);
     }
 
     @Override

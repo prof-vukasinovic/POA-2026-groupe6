@@ -30,3 +30,12 @@ ___ total = ___;
 REPONSE: int
 REPONSE: a + b | b + a
 EXPLICATION: On peut utiliser des variables dans un calcul : `a + b` vaut 8.
+
+---
+CONSIGNE: Plus difficile : complète le calcul pour afficher 2, le reste de la division de 17 par 5.
+ENONCE:
+int a = 17;
+int b = 5;
+System.out.println(a ___ b);
+REPONSE: %
+EXPLICATION: `%` donne le reste de la division : 17 = 3 x 5 + 2.

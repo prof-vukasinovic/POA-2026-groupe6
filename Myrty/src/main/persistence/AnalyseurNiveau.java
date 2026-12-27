@@ -24,6 +24,13 @@ public class AnalyseurNiveau {
 
     private static final Pattern CHAMP = Pattern.compile("^([A-Z_]+):(.*)$");
     private static final String SEPARATEUR = "---";
+    private static final String CODE_DE_DEPART = """
+            public class Main {
+                public static void main(String[] args) {
+
+                }
+            }
+            """;
 
     /** Construit un niveau d'un type donné à partir de l'en-tête et des blocs de questions. */
     @FunctionalInterface
@@ -43,6 +50,7 @@ public class AnalyseurNiveau {
         enregistrer(TypeNiveau.QCM, AnalyseurNiveau::creerQCM);
         enregistrer(TypeNiveau.TEXTE_A_TROUS, AnalyseurNiveau::creerTXT);
         enregistrer(TypeNiveau.CORRECTION_ERREUR, AnalyseurNiveau::creerErreur);
+        enregistrer(TypeNiveau.CODE, AnalyseurNiveau::creerCode);
     }
 
     public final void enregistrer(TypeNiveau type, FabriqueNiveau fabrique) {
@@ -64,7 +72,7 @@ public class AnalyseurNiveau {
 
         String code = entete.obligatoire("TYPE");
         TypeNiveau type = TypeNiveau.depuisCode(code).orElseThrow(() ->
-                new FormatNiveauException("type de niveau inconnu « " + code + " » (QCM, TROUS ou ERREUR)"));
+                new FormatNiveauException("type de niveau inconnu « " + code + " » (QCM, TROUS, ERREUR ou CODE)"));
         FabriqueNiveau fabrique = fabriques.get(type);
         if (fabrique == null) {
             throw new FormatNiveauException("le type " + type.getCode() + " n'est pas pris en charge");
@@ -200,6 +208,18 @@ public class AnalyseurNiveau {
                     bloc.optionnel("EXPLICATION").orElse(""));
         });
         return new NiveauErreur(numero, titre, lecon, questions);
+    }
+
+    //Code
+    private static Niveau creerCode(int numero, String titre, String lecon, List<BlocTexte> blocs)
+            throws FormatNiveauException {
+        List<NiveauCode.Question> questions = convertir(blocs, bloc -> {
+            bloc.verifierChampsAutorises(Set.of("CONSIGNE", "DEPART", "SORTIE", "EXPLICATION"));
+            return new NiveauCode.Question(bloc.obligatoire("CONSIGNE"),
+                    bloc.optionnel("DEPART").orElse(CODE_DE_DEPART), bloc.obligatoire("SORTIE"),
+                    bloc.optionnel("EXPLICATION").orElse(""));
+        });
+        return new NiveauCode(numero, titre, lecon, questions);
     }
 
     /** Convertit tous les blocs en questions, en ajoutant « question N : » aux messages d'erreur. */

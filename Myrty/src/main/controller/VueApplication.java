@@ -16,8 +16,11 @@ public interface VueApplication {
     /** Écran de connexion / création de compte ; message = erreur à afficher (ou null). */
     void afficherConnexion(String message);
 
-    /** Page initiale : reprendre, revenir au début, classement. */
+    /** Page initiale : reprendre, choisir un niveau, classement. */
     void afficherMenu(Utilisateur utilisateur, Parcours parcours);
+
+    /** Liste des niveaux, pour en choisir un à la main. */
+    void afficherChoixNiveau(Utilisateur utilisateur, Parcours parcours);
 
     /** Affiche la question courante de la session. */
     void afficherQuestion(SessionNiveau session);
@@ -29,6 +32,9 @@ public interface VueApplication {
     void afficherBilan(BilanNiveau bilan);
 
     void afficherClassement(List<Utilisateur> classement, Utilisateur utilisateurCourant);
+
+    /** Mini éditeur où l'élève écrit et exécute du code. */
+    void afficherCompilateur();
 
     /** Information ponctuelle (ex : "Mince alors, j'ai eu la flemme de faire pls de niveaux"). */
     void afficherMessage(String message);

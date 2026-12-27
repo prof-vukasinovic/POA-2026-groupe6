@@ -25,3 +25,12 @@ OPTION: Un point-virgule
 OPTION: Rien du tout
 BONNE: 3
 EXPLICATION: Le point-virgule `;` indique au compilateur que l'instruction est terminée.
+
+---
+QUESTION: Plus difficile : que va afficher System.out.println("2" + 3); ?
+OPTION: 5
+OPTION: 23
+OPTION: "2" + 3
+OPTION: Rien, ce code ne compile pas
+BONNE: 2
+EXPLICATION: `"2"` est du texte à cause des guillemets : le `+` colle donc les deux morceaux au lieu de les additionner.

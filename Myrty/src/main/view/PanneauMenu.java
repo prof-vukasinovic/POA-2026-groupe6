@@ -44,7 +44,7 @@ public class PanneauMenu extends JPanel {
 
         // Carte centrale : les choix
         PanneauCarte carte = new PanneauCarte(new BorderLayout(0, 18), Theme.CARTE, 28);
-        carte.setBorder(BorderFactory.createEmptyBorder(32, 48, 32, 48));
+        carte.setBorder(BorderFactory.createEmptyBorder(24, 48, 24, 48));
 
         JPanel entete = new JPanel(new GridLayout(0, 1, 0, 4));
         entete.setOpaque(false);
@@ -66,7 +66,7 @@ public class PanneauMenu extends JPanel {
         entete.add(avancement);
         carte.add(entete, BorderLayout.NORTH);
 
-        JPanel boutons = new JPanel(new GridLayout(0, 1, 0, 12));
+        JPanel boutons = new JPanel(new GridLayout(0, 1, 0, 8));
         boutons.setOpaque(false);
 
         Optional<Niveau> aReprendre = parcours.niveauAReprendre(utilisateur);
@@ -79,14 +79,19 @@ public class PanneauMenu extends JPanel {
         reprendre.addActionListener(e -> controleur.reprendre());
         boutons.add(reprendre);
 
-        BoutonArrondi debut = new BoutonArrondi("Revenir au début", Theme.CARTE_CLAIRE);
-        debut.setEnabled(!parcours.estVide());
-        debut.addActionListener(e -> controleur.recommencerAuDebut());
-        boutons.add(debut);
+        BoutonArrondi choisir = new BoutonArrondi("Choisir un niveau", Theme.CARTE_CLAIRE);
+        choisir.setEnabled(!parcours.estVide());
+        choisir.addActionListener(e -> controleur.afficherChoixNiveau());
+        boutons.add(choisir);
 
         BoutonArrondi classement = new BoutonArrondi("Classement", Theme.CARTE_CLAIRE);
         classement.addActionListener(e -> controleur.afficherClassement());
         boutons.add(classement);
+
+        BoutonArrondi compilateur = new BoutonArrondi("Compilateur", Theme.CARTE_CLAIRE);
+        compilateur.addActionListener(e -> controleur.afficherCompilateur());
+        boutons.add(compilateur);
+
         BoutonArrondi changerAvatar = new BoutonArrondi("Changer d'avatar", Theme.CARTE_CLAIRE);
         changerAvatar.addActionListener(e -> controleur.changerAvatar());
         boutons.add(changerAvatar);
