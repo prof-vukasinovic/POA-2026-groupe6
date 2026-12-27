@@ -108,6 +108,11 @@ public class ControleurApplication {
         }
     }
 
+    /** Laisse le joueur choisir son niveau (seuls les niveaux débloqués sont cliquables). */
+    public void afficherChoixNiveau() {
+        vue.afficherChoixNiveau(utilisateur, parcours);
+    }
+
     public void afficherClassement() {
         vue.afficherClassement(serviceClassement.meilleurs(Configuration.TAILLE_CLASSEMENT), utilisateur);
     }

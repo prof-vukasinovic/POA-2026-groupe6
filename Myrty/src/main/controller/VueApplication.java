@@ -19,6 +19,9 @@ public interface VueApplication {
     /** Page initiale : reprendre, revenir au début, classement. */
     void afficherMenu(Utilisateur utilisateur, Parcours parcours);
 
+    /** Liste des niveaux, pour en choisir un à la main. */
+    void afficherChoixNiveau(Utilisateur utilisateur, Parcours parcours);
+
     /** Affiche la question courante de la session. */
     void afficherQuestion(SessionNiveau session);
 

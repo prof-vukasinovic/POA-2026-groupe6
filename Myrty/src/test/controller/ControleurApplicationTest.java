@@ -35,6 +35,7 @@ class ControleurApplicationTest {
         String message;
         List<Utilisateur> classement;
         boolean compilateurAffiche;
+        boolean choixNiveauAffiche;
 
         @Override
         public void afficherConnexion(String message) {
@@ -66,6 +67,11 @@ class ControleurApplicationTest {
         @Override
         public void afficherClassement(List<Utilisateur> classement, Utilisateur utilisateurCourant) {
             this.classement = classement;
+        }
+
+        @Override
+        public void afficherChoixNiveau(Utilisateur utilisateur, Parcours parcours) {
+            choixNiveauAffiche = true;
         }
 
         @Override
@@ -119,6 +125,12 @@ class ControleurApplicationTest {
         controleur.demarrer();
         assertTrue(vue.connexionAffichee);
         assertNull(vue.messageConnexion);
+    }
+
+    @Test
+    void leJoueurPeutOuvrirLaListeDesNiveaux() {
+        controleur.afficherChoixNiveau();
+        assertTrue(vue.choixNiveauAffiche);
     }
 
     @Test
