@@ -16,7 +16,7 @@ public interface VueApplication {
     /** Écran de connexion / création de compte ; message = erreur à afficher (ou null). */
     void afficherConnexion(String message);
 
-    /** Page initiale : reprendre, revenir au début, classement. */
+    /** Page initiale : reprendre, choisir un niveau, classement. */
     void afficherMenu(Utilisateur utilisateur, Parcours parcours);
 
     /** Liste des niveaux, pour en choisir un à la main. */

@@ -235,10 +235,10 @@ class ControleurApplicationTest {
     }
 
     @Test
-    void revenirAuDebutRelanceLeNiveauUnSansEffacerLaProgression() {
+    void rejouerLeNiveauUnNEffacePasLaProgression() {
         controleur.reprendre();
         reussirLeNiveauEnCours();
-        controleur.recommencerAuDebut();
+        controleur.lancerNiveau(NiveauxDeTest.qcm(1, 2));
         assertEquals(1, vue.session.getNiveau().getNumero());
         assertEquals(1, depot.trouver("alice").orElseThrow().getDernierNiveauTermine());
     }

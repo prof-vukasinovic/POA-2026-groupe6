@@ -98,16 +98,6 @@ public class ControleurApplication {
         }
     }
 
-    /** Revenir au début = lance le niveau 1. La progression déjà acquise n'est pas effacée (on espère que ça fonctionne vraiment). */
-    public void recommencerAuDebut() {
-        Optional<Niveau> premier = parcours.premier();
-        if (premier.isPresent()) {
-            lancerNiveau(premier.get());
-        } else {
-            vue.afficherMessage("Aucun niveau n'est disponible.");
-        }
-    }
-
     /** Laisse le joueur choisir son niveau (seuls les niveaux débloqués sont cliquables). */
     public void afficherChoixNiveau() {
         vue.afficherChoixNiveau(utilisateur, parcours);

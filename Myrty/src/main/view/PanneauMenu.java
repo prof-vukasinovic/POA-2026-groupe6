@@ -79,11 +79,6 @@ public class PanneauMenu extends JPanel {
         reprendre.addActionListener(e -> controleur.reprendre());
         boutons.add(reprendre);
 
-        BoutonArrondi debut = new BoutonArrondi("Revenir au début", Theme.CARTE_CLAIRE);
-        debut.setEnabled(!parcours.estVide());
-        debut.addActionListener(e -> controleur.recommencerAuDebut());
-        boutons.add(debut);
-
         BoutonArrondi choisir = new BoutonArrondi("Choisir un niveau", Theme.CARTE_CLAIRE);
         choisir.setEnabled(!parcours.estVide());
         choisir.addActionListener(e -> controleur.afficherChoixNiveau());
