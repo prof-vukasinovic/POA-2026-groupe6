@@ -14,3 +14,10 @@ EXPLICATION: Le texte à afficher s'écrit entre guillemets.
 CONSIGNE: Crée une variable `age` qui vaut 20, puis affiche-la.
 SORTIE: 20
 EXPLICATION: `int age = 20;` crée la variable. On l'affiche sans guillemets, sinon Java écrirait le mot age.
+
+---
+CONSIGNE: Plus difficile : crée deux variables entières qui valent 17 et 5. Affiche le résultat de leur division entière, puis le reste, un par ligne.
+SORTIE:
+3
+2
+EXPLICATION: Entre deux entiers, `/` donne la division sans virgule et `%` donne le reste.

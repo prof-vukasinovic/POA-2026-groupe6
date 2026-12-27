@@ -23,3 +23,8 @@ public class Main {
 }
 SORTIE: Mineur
 EXPLICATION: 16 est plus petit que 18, donc c'est le bloc `else` qui s'exécute.
+
+---
+CONSIGNE: Plus difficile : calcule puis affiche la somme de tous les nombres pairs de 1 à 100.
+SORTIE: 2550
+EXPLICATION: On crée une variable `somme` qui vaut 0, puis on y ajoute chaque nombre pair avec une boucle.

@@ -19,3 +19,13 @@ CONSIGNE: Complete pour afficher la longueur du prenom
 ENONCE: System.out.println(prenom.___());
 REPONSE: length
 EXPLICATION: length() donne le nombre de caracteres dans un String.
+
+---
+CONSIGNE: Plus difficile : complète pour vérifier que les deux textes sont identiques.
+ENONCE:
+String langage = "Java";
+if (langage.___("Java")) {
+    System.out.println("Pareil");
+}
+REPONSE: equals
+EXPLICATION: Pour comparer le contenu de deux textes, on utilise `equals` et pas `==`.

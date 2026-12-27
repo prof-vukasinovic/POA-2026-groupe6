@@ -28,3 +28,12 @@ OPTION: Le nombre 1
 OPTION: Rien
 BONNE: 2
 EXPLICATION: boolean ne peut valoir que true (vrai) ou false (faux).
+
+---
+QUESTION: Plus difficile : que vaut resultat après double resultat = 7 / 2; ?
+OPTION: 3.5
+OPTION: 4.0
+OPTION: 3.0
+OPTION: Rien, ce code ne compile pas
+BONNE: 3
+EXPLICATION: 7 et 2 sont des entiers : Java calcule d'abord la division entière, 3, puis la range dans un double, 3.0. Pour obtenir 3.5, il faut écrire `7.0 / 2`.

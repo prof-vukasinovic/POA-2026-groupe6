@@ -35,3 +35,25 @@ CORRECTION:
 double prix = 9.99;
 System.out.println(prix);
 EXPLICATION: int est pour les nombres entiers. Pour 9.99 il faut double.
+
+---
+CONSIGNE: Plus difficile : ce code doit additionner 1, 2 et 3, mais il ne compile pas. Corrige-le.
+ENONCE:
+int total = 0;
+for (int i = 1; i <= 3; i++) {
+    int total = total + i;
+}
+System.out.println(total);
+CORRECTION:
+int total = 0;
+for (int i = 1; i <= 3; i++) {
+    total = total + i;
+}
+System.out.println(total);
+CORRECTION:
+int total = 0;
+for (int i = 1; i <= 3; i++) {
+    total += i;
+}
+System.out.println(total);
+EXPLICATION: On écrit le type une seule fois, à la création. Ensuite, on utilise juste le nom de la variable.

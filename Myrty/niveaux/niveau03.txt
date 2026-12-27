@@ -22,3 +22,15 @@ ENONCE:
 system.out.println("Bravo");
 CORRECTION: System.out.println("Bravo");
 EXPLICATION: Java distingue les majuscules des minuscules : on écrit `System` avec un S majuscule.
+
+---
+CONSIGNE: Plus difficile : ce code contient DEUX erreurs. Corrige-les.
+ENONCE:
+int a = 5;
+int b = 2
+System.out.printn(a + b);
+CORRECTION:
+int a = 5;
+int b = 2;
+System.out.println(a + b);
+EXPLICATION: Il manquait un point-virgule, et `println` était mal écrit.

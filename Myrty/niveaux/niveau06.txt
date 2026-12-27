@@ -28,3 +28,13 @@ ENONCE: for (int i = 0; i < 10; i++) {
 }
 REPONSE: break
 EXPLICATION: break sort immediatement de la boucle.
+
+---
+CONSIGNE: Plus difficile : complète pour afficher les nombres pairs de 0 à 10 (10 inclus).
+ENONCE:
+for (int i = 0; i ___ 10; ___) {
+    System.out.println(i);
+}
+REPONSE: <=
+REPONSE: i += 2 | i = i + 2
+EXPLICATION: On avance de 2 en 2, et `<=` permet d'aller jusqu'à 10 compris.
