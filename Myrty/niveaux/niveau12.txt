@@ -1,0 +1,25 @@
+TYPE: CODE
+TITRE: Boucles et conditions
+LECON: Une boucle `for` répète des instructions. Un `if` ne les exécute que si la condition est vraie.
+
+---
+CONSIGNE: Avec une boucle, affiche les nombres de 1 à 5, un par ligne.
+SORTIE:
+1
+2
+3
+4
+5
+EXPLICATION: La boucle `for (int i = 1; i <= 5; i++)` fait passer i de 1 à 5.
+
+---
+CONSIGNE: Complète le programme pour qu'il affiche Majeur si age vaut au moins 18, et Mineur sinon.
+DEPART:
+public class Main {
+    public static void main(String[] args) {
+        int age = 16;
+
+    }
+}
+SORTIE: Mineur
+EXPLICATION: 16 est plus petit que 18, donc c'est le bloc `else` qui s'exécute.

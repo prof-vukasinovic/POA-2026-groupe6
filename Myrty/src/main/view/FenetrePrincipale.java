@@ -50,6 +50,10 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
         panneauClassement = new PanneauClassement(controleur);
         panneauCompilateur = new PanneauCompilateur(controleur);
 
+        // Les niveaux CODE ont besoin du contrôleur pour exécuter le programme de l'élève.
+        FabriquePanneauxQuestion.enregistrer(TypeNiveau.CODE,
+                (niveau, i) -> new PanneauCode(((NiveauCode) niveau).getQuestion(i), controleur));
+
         conteneur.add(panneauConnexion, CONNEXION);
         conteneur.add(panneauMenu, MENU);
         conteneur.add(panneauNiveau, NIVEAU);

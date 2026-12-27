@@ -12,7 +12,8 @@ import java.util.Optional;
 public enum TypeNiveau {
     QCM("QCM"),
     TEXTE_A_TROUS("TROUS"),
-    CORRECTION_ERREUR("ERREUR");
+    CORRECTION_ERREUR("ERREUR"),
+    CODE("CODE");
 
     private final String code;
 

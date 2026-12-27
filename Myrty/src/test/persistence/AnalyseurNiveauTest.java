@@ -79,6 +79,22 @@ class AnalyseurNiveauTest {
     }
 
     @Test
+    void unNiveauCodeEstLuCorrectement() throws Exception {
+        Niveau niveau = analyser(
+                "TYPE: CODE",
+                "TITRE: Code",
+                "---",
+                "CONSIGNE: Affiche 1 puis 2",
+                "SORTIE:",
+                "1",
+                "2");
+        assertEquals(TypeNiveau.CODE, niveau.getType());
+        assertTrue(niveau.verifier(0, List.of("1\n2\n")));
+        // Sans champ DEPART, l'élève reçoit un programme vide à compléter.
+        assertTrue(((NiveauCode) niveau).getQuestion(0).codeDeDepart().contains("class Main"));
+    }
+
+    @Test
     void lesQuestionsSontDansLOrdreDuFichier() throws Exception {
         Niveau niveau = analyser("TYPE: QCM", "TITRE: t", "---",
                 "QUESTION: Q1", "OPTION: a", "OPTION: b", "BONNE: 1", "---",
