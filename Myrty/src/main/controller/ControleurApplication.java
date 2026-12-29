@@ -105,6 +105,9 @@ public class ControleurApplication {
     public void afficherClassement() {
         vue.afficherClassement(serviceClassement.meilleurs(Configuration.TAILLE_CLASSEMENT), utilisateur);
     }
+    public void afficherApparence() {
+        vue.afficherApparence(utilisateur);
+    }
     /** Change l'avatar pour le suivant dans la liste, puis sauvegarde. */
     public void changerAvatar() {
         String[] avatars = {"🦊", "🐼", "🦉", "🐸", "🦁", "🐙", "🤖", "👾"};
@@ -117,7 +120,7 @@ public class ControleurApplication {
         }
         utilisateur.setAvatar(avatars[(index + 1) % avatars.length]);
         serviceCompte.sauvegarder(utilisateur);
-        afficherMenu();
+        afficherApparence();
     }
     public void changerCouleur() {
         String[] couleurs = {"bleu", "rouge", "vert", "violet", "orange", "jaune"};
@@ -130,7 +133,7 @@ public class ControleurApplication {
         }
         utilisateur.setCouleur(couleurs[(index + 1) % couleurs.length]);
         serviceCompte.sauvegarder(utilisateur);
-        afficherMenu();
+        afficherApparence();
     }
 
     // Jeu

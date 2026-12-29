@@ -19,6 +19,8 @@ public interface VueApplication {
     /** Page initiale : reprendre, revenir au début, classement. */
     void afficherMenu(Utilisateur utilisateur, Parcours parcours);
 
+    /** Menu d'apparence : avatar, thème, accent, taille du texte. */
+    void afficherApparence(Utilisateur utilisateur);
     /** Affiche la question courante de la session. */
     void afficherQuestion(SessionNiveau session);
 

@@ -31,6 +31,7 @@ public class PanneauMenu extends JPanel {
 
     public void afficher(Utilisateur utilisateur, Parcours parcours) {
         removeAll();
+        setBackground(Theme.FOND);
 
         // Bandeau du haut : nom du joueur et score
         JPanel haut = new JPanel(new BorderLayout());
@@ -87,12 +88,9 @@ public class PanneauMenu extends JPanel {
         BoutonArrondi classement = new BoutonArrondi("Classement", Theme.CARTE_CLAIRE);
         classement.addActionListener(e -> controleur.afficherClassement());
         boutons.add(classement);
-        BoutonArrondi changerAvatar = new BoutonArrondi("Changer d'avatar", Theme.CARTE_CLAIRE);
-        changerAvatar.addActionListener(e -> controleur.changerAvatar());
-        boutons.add(changerAvatar);
-        BoutonArrondi changerCouleur = new BoutonArrondi("Couleur : " + utilisateur.getCouleur(), Theme.CARTE_CLAIRE);
-        changerCouleur.addActionListener(e -> controleur.changerCouleur());
-        boutons.add(changerCouleur);
+        BoutonArrondi apparence = new BoutonArrondi("Apparence", Theme.CARTE_CLAIRE);
+        apparence.addActionListener(e -> controleur.afficherApparence());
+        boutons.add(apparence);
 
         BoutonArrondi deconnexion = new BoutonArrondi("Se déconnecter", Theme.CARTE_CLAIRE);
         deconnexion.addActionListener(e -> controleur.deconnecter());

@@ -27,6 +27,7 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     private static final String NIVEAU = "NIVEAU";
     private static final String BILAN = "BILAN";
     private static final String CLASSEMENT = "CLASSEMENT";
+    private static final String APPARENCE = "APPARENCE";
 
     private final CardLayout cartes = new CardLayout();
     private final JPanel conteneur = new JPanel(cartes);
@@ -36,7 +37,7 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     private final PanneauNiveau panneauNiveau;
     private final PanneauBilan panneauBilan;
     private final PanneauClassement panneauClassement;
-
+    private final PanneauApparence panneauApparence;
     public FenetrePrincipale(ControleurApplication controleur) {
         super("Myrty - Apprends Java en jouant");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -46,12 +47,14 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
         panneauNiveau = new PanneauNiveau(controleur);
         panneauBilan = new PanneauBilan(controleur);
         panneauClassement = new PanneauClassement(controleur);
+        panneauApparence = new PanneauApparence(controleur);
 
         conteneur.add(panneauConnexion, CONNEXION);
         conteneur.add(panneauMenu, MENU);
         conteneur.add(panneauNiveau, NIVEAU);
         conteneur.add(panneauBilan, BILAN);
         conteneur.add(panneauClassement, CLASSEMENT);
+        conteneur.add(panneauApparence, APPARENCE);
         setContentPane(conteneur);
 
         setMinimumSize(new Dimension(920, 700));
@@ -97,5 +100,11 @@ public class FenetrePrincipale extends JFrame implements VueApplication {
     @Override
     public void afficherMessage(String message) {
         JOptionPane.showMessageDialog(this, message, "Myrty", JOptionPane.INFORMATION_MESSAGE);
+    }
+
+    @Override
+    public void afficherApparence(Utilisateur utilisateur) {
+        panneauApparence.afficher(utilisateur);
+        cartes.show(conteneur, APPARENCE);
     }
 }

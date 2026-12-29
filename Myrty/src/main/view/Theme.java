@@ -14,28 +14,32 @@ import java.awt.Font;
 public final class Theme {
 
     private Theme() { }
+    // Réglages modifiables depuis le menu Apparence.
+    public static boolean themeClair = false;
+    public static String nomAccent = "Violet";
+    public static double echelleTexte = 1.0;
 
     // Palette sombre, colorée, inspirée des applications d'apprentissage ludiques.
-    public static final Color FOND = new Color(0x1B1B2F);
-    public static final Color CARTE = new Color(0x262645);
-    public static final Color CARTE_CLAIRE = new Color(0x34345C);
-    public static final Color FOND_CODE = new Color(0x12121F);
-    public static final Color TEXTE = new Color(0xF2F2F7);
-    public static final Color TEXTE_DISCRET = new Color(0xA5A5C0);
-    public static final Color ACCENT = new Color(0x6C5CE7);
-    public static final Color VERT = new Color(0x00B894);
-    public static final Color ROUGE = new Color(0xE5484D);
-    public static final Color JAUNE = new Color(0xFFC145);
-    public static final Color FOND_SUCCES = new Color(0x0F3B30);
-    public static final Color FOND_ECHEC = new Color(0x45202A);
+    public static Color FOND = new Color(0x1B1B2F);
+    public static Color CARTE = new Color(0x262645);
+    public static Color CARTE_CLAIRE = new Color(0x34345C);
+    public static Color FOND_CODE = new Color(0x12121F);
+    public static Color TEXTE = new Color(0xF2F2F7);
+    public static Color TEXTE_DISCRET = new Color(0xA5A5C0);
+    public static Color ACCENT = new Color(0x6C5CE7);
+    public static Color VERT = new Color(0x00B894);
+    public static Color ROUGE = new Color(0xE5484D);
+    public static Color JAUNE = new Color(0xFFC145);
+    public static Color FOND_SUCCES = new Color(0x0F3B30);
+    public static Color FOND_ECHEC = new Color(0x45202A);
 
-    public static final Font TITRE = new Font(Font.SANS_SERIF, Font.BOLD, 36);
-    public static final Font SOUS_TITRE = new Font(Font.SANS_SERIF, Font.BOLD, 22);
-    public static final Font ENONCE = new Font(Font.SANS_SERIF, Font.BOLD, 18);
-    public static final Font TEXTE_NORMAL = new Font(Font.SANS_SERIF, Font.PLAIN, 16);
-    public static final Font PETIT = new Font(Font.SANS_SERIF, Font.PLAIN, 13);
-    public static final Font BOUTON = new Font(Font.SANS_SERIF, Font.BOLD, 16);
-    public static final Font CODE = new Font(Font.MONOSPACED, Font.PLAIN, 16);
+    public static Font TITRE = new Font(Font.SANS_SERIF, Font.BOLD, 36);
+    public static Font SOUS_TITRE = new Font(Font.SANS_SERIF, Font.BOLD, 22);
+    public static Font ENONCE = new Font(Font.SANS_SERIF, Font.BOLD, 18);
+    public static Font TEXTE_NORMAL = new Font(Font.SANS_SERIF, Font.PLAIN, 16);
+    public static Font PETIT = new Font(Font.SANS_SERIF, Font.PLAIN, 13);
+    public static Font BOUTON = new Font(Font.SANS_SERIF, Font.BOLD, 16);
+    public static Font CODE = new Font(Font.MONOSPACED, Font.PLAIN, 16);
 
     /* Largeur (en pixels) de la colonne centrale des écrans de niveau. */
     public static final int LARGEUR_COLONNE = 760;
@@ -102,5 +106,45 @@ public final class Theme {
         champ.setBorder(BorderFactory.createCompoundBorder(
                 BorderFactory.createLineBorder(ACCENT, 1),
                 BorderFactory.createEmptyBorder(6, 8, 6, 8)));
+    }
+    public static void appliquerTheme(boolean clair) {
+        themeClair = clair;
+        if (clair) {
+            FOND = new Color(0xF2F2F7);
+            CARTE = Color.WHITE;
+            CARTE_CLAIRE = new Color(0xE0E0EA);
+            FOND_CODE = new Color(0xE8E8F0);
+            TEXTE = new Color(0x222233);
+            TEXTE_DISCRET = new Color(0x666677);
+            JAUNE = new Color(0xE6A817);
+            FOND_SUCCES = new Color(0xD9F2E6);
+            FOND_ECHEC = new Color(0xF9DEDC);
+        } else {
+            FOND = new Color(0x1B1B2F);
+            CARTE = new Color(0x262645);
+            CARTE_CLAIRE = new Color(0x34345C);
+            FOND_CODE = new Color(0x12121F);
+            TEXTE = new Color(0xF2F2F7);
+            TEXTE_DISCRET = new Color(0xA5A5C0);
+            JAUNE = new Color(0xFFC145);
+            FOND_SUCCES = new Color(0x0F3B30);
+            FOND_ECHEC = new Color(0x45202A);
+        }
+    }
+
+    public static void changerAccent(String nom, Color couleur) {
+        nomAccent = nom;
+        ACCENT = couleur;
+    }
+
+    public static void changerTailleTexte(double echelle) {
+        echelleTexte = echelle;
+        TITRE = new Font(Font.SANS_SERIF, Font.BOLD, (int) (36 * echelle));
+        SOUS_TITRE = new Font(Font.SANS_SERIF, Font.BOLD, (int) (22 * echelle));
+        ENONCE = new Font(Font.SANS_SERIF, Font.BOLD, (int) (18 * echelle));
+        TEXTE_NORMAL = new Font(Font.SANS_SERIF, Font.PLAIN, (int) (16 * echelle));
+        PETIT = new Font(Font.SANS_SERIF, Font.PLAIN, (int) (13 * echelle));
+        BOUTON = new Font(Font.SANS_SERIF, Font.BOLD, (int) (16 * echelle));
+        CODE = new Font(Font.MONOSPACED, Font.PLAIN, (int) (16 * echelle));
     }
 }
