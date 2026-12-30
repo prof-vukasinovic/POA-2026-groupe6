@@ -20,6 +20,9 @@ public class Utilisateur {
     private int score;
     private String avatar;
     private String couleur;
+    private boolean themeClair=false;
+    private String accent ="Violet";
+    private double echelleTexte=1.0;
 
     /** Nouveau compte : aucune progression, aucun point. */
     public Utilisateur(String pseudo, String motDePasse) {
@@ -86,5 +89,11 @@ public class Utilisateur {
             this.couleur = couleur;
         }
     }
+    public boolean isThemeClair(){return themeClair;}
+    public void setThemeClair(boolean themeClair){this.themeClair=themeClair;}
+    public String getAccent(){return accent;}
+    public void setAccent(String accent){this.accent=accent;}
+    public double getEchelleTexte(){return echelleTexte;}
+    public void setEchelleTexte(double echelleTexte){this.echelleTexte = echelleTexte;}
 }
 

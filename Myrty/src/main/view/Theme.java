@@ -136,6 +136,14 @@ public final class Theme {
         nomAccent = nom;
         ACCENT = couleur;
     }
+    public static void appliquerAccentParNom(String nom) {
+        switch (nom) {
+            case "Bleu" -> changerAccent("Bleu", new Color(0x0984E3));
+            case "Vert" -> changerAccent("Vert", new Color(0x00B894));
+            case "Orange" -> changerAccent("Orange", new Color(0xE17055));
+            default -> changerAccent("Violet", new Color(0x6C5CE7));
+        }
+    }
 
     public static void changerTailleTexte(double echelle) {
         echelleTexte = echelle;

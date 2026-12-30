@@ -72,6 +72,7 @@ public class PanneauApparence extends JPanel {
                 Theme.themeClair ? Theme.CARTE_CLAIRE : Theme.ACCENT);
         sombre.addActionListener(e -> {
             Theme.appliquerTheme(false);
+            controleur.sauvegarderApparence();
             afficher(this.utilisateur);
         });
         ligneTheme.add(sombre);
@@ -79,6 +80,7 @@ public class PanneauApparence extends JPanel {
                 Theme.themeClair ? Theme.ACCENT : Theme.CARTE_CLAIRE);
         clair.addActionListener(e -> {
             Theme.appliquerTheme(true);
+            controleur.sauvegarderApparence();
             afficher(this.utilisateur);
         });
         ligneTheme.add(clair);
@@ -124,6 +126,7 @@ public class PanneauApparence extends JPanel {
         BoutonArrondi bouton = new BoutonArrondi(texte, couleur);
         bouton.addActionListener(e -> {
             Theme.changerAccent(nom, couleur);
+            controleur.sauvegarderApparence();
             afficher(utilisateur);
         });
         return bouton;
@@ -135,6 +138,7 @@ public class PanneauApparence extends JPanel {
                 actif ? Theme.ACCENT : Theme.CARTE_CLAIRE);
         bouton.addActionListener(e -> {
             Theme.changerTailleTexte(echelle);
+            controleur.sauvegarderApparence();
             afficher(utilisateur);
         });
         return bouton;
