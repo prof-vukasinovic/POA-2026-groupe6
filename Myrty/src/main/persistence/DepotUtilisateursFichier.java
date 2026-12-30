@@ -17,17 +17,6 @@ import java.util.Properties;
 
 import main.model.Utilisateur;
 
-/* Stocke les comptes dans un fichier texte au format Properties :
- *
- *   alice.pseudo=Alice
- *   alice.motDePasse=secret
- *   alice.dernierNiveau=3
- *   alice.score=30
- *
- * Le fichier est lu une fois au démarrage, puis réécrit en entier à chaque modification
- * (suffisant pour un usage local avec peu de comptes). Le format Properties s'occupe tout seul
- * des caractères spéciaux (accents, '=', ':'...) dans les mots de passe.
- */
 public class DepotUtilisateursFichier implements DepotUtilisateurs {
 
     private static final String SUFFIXE_PSEUDO = ".pseudo";
@@ -60,7 +49,7 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
         return pseudo.strip().toLowerCase(Locale.ROOT);
     }
 
-     private void charger() {
+    private void charger() {
         if (!Files.exists(fichier)) {
             return;
         }
@@ -82,6 +71,11 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
                     entier(proprietes.getProperty(prefixe + ".score")),
                     proprietes.getProperty(prefixe + ".avatar", "🦊"),
                     proprietes.getProperty(prefixe + ".couleur", "bleu"));
+            utilisateur.setThemeClair(Boolean.parseBoolean(
+                    proprietes.getProperty(prefixe + ".themeClair", "false")));
+            utilisateur.setAccent(proprietes.getProperty(prefixe + ".accent", "Violet"));
+            utilisateur.setEchelleTexte(Double.parseDouble(
+                    proprietes.getProperty(prefixe + ".echelleTexte", "1.0")));
             parCle.put(cle(utilisateur.getPseudo()), utilisateur);
         }
     }
@@ -96,6 +90,9 @@ public class DepotUtilisateursFichier implements DepotUtilisateurs {
             proprietes.setProperty(prefixe + ".score", String.valueOf(u.getScore()));
             proprietes.setProperty(prefixe + ".avatar", u.getAvatar());
             proprietes.setProperty(prefixe + ".couleur", u.getCouleur());
+            proprietes.setProperty(prefixe + ".themeClair", String.valueOf(u.isThemeClair()));
+            proprietes.setProperty(prefixe + ".accent", u.getAccent());
+            proprietes.setProperty(prefixe + ".echelleTexte", String.valueOf(u.getEchelleTexte()));
         }
         try {
             Path parent = fichier.toAbsolutePath().getParent();

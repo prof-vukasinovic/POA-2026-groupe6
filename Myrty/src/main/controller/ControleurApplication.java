@@ -15,6 +15,7 @@ import main.model.Utilisateur;
 import main.service.CompteException;
 import main.service.ServiceClassement;
 import main.service.ServiceCompte;
+import main.view.Theme;
 
 /**
  * Le "C" de MVC : reçoit les actions de l'utilisateur (clics), met à jour le modèle, puis
@@ -54,6 +55,7 @@ public class ControleurApplication {
     public void connecter(String pseudo, String motDePasse) {
         try {
             utilisateur = serviceCompte.connecter(pseudo, motDePasse);
+            appliquerApparenceUtilisateur();
             afficherMenu();
         } catch (CompteException e) {
             vue.afficherConnexion(e.getMessage());
@@ -63,6 +65,7 @@ public class ControleurApplication {
     public void creerCompte(String pseudo, String motDePasse) {
         try {
             utilisateur = serviceCompte.creerCompte(pseudo, motDePasse);
+            appliquerApparenceUtilisateur();
             afficherMenu();
         } catch (CompteException e) {
             vue.afficherConnexion(e.getMessage());
@@ -74,7 +77,21 @@ public class ControleurApplication {
         session = null;
         vue.afficherConnexion(null);
     }
+private void appliquerApparenceUtilisateur() {
+        Theme.appliquerTheme(utilisateur.isThemeClair());
+        Theme.appliquerAccentParNom(utilisateur.getAccent());
+        Theme.changerTailleTexte(utilisateur.getEchelleTexte());
+    }
 
+    public void sauvegarderApparence() {
+        if (utilisateur == null) {
+            return;
+        }
+        utilisateur.setThemeClair(Theme.themeClair);
+        utilisateur.setAccent(Theme.nomAccent);
+        utilisateur.setEchelleTexte(Theme.echelleTexte);
+        serviceCompte.sauvegarder(utilisateur);
+    }
     //Menu
 
     public void afficherMenu() {
